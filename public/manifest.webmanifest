@@ -1,0 +1,15 @@
+{
+  "name": "Swallow — Learn. Code. Create.",
+  "short_name": "Swallow",
+  "description": "Learn programming through five-minute lessons with Qaldirg‘och.",
+  "lang": "uz",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FBF5E9",
+  "theme_color": "#1D3C78",
+  "icons": [
+    { "src": "/swallow-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
